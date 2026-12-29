@@ -87,18 +87,18 @@ Gestión de clientes, mascotas, citas, historial clínico e inventario.
 </td>
 <td width="50%" valign="top">
  
-### 🎙️ Ghostface Voice
-Cambiador de voz en tiempo real para Android con baja latencia.
+### 💧 AquaControl
+Plataforma web diseñada para facilitar la gestión administrativa del servicio de agua potable, centralizando el control de pagos, adeudos y avisos por localidad.
  
-`Kotlin` `C++` `Oboe`
+`PHP` `Laravel` `MySQL`
  
-**Estado:** [EN DESARROLLO / TERMINADO]<br/>
-[🔗 Repositorio](https://github.com/TU_USUARIO/REPO)
+**Estado:** COLABORACIÓN PROFESIONAL<br/>
+[🔗 Repositorio](https://github.com/temolzin/AquaGeneric)
  
 </td>
 </tr>
 </table>
- 
+
 ---
  
 <a id="certificados"></a>
@@ -109,18 +109,18 @@ Cambiador de voz en tiempo real para Android con baja latencia.
 <tr>
 <td align="center" width="33%">
 <img src="certificados/certificado1.png" width="100%" alt="Certificado 1"/><br/>
-<b>[NOMBRE DEL CERTIFICADO]</b><br/>
-<sub>[INSTITUCIÓN] · [AÑO]</sub>
+<b>Foundations in Generative AI</b><br/>
+<sub>IBM SkillsBuild · 2026</sub>
 </td>
 <td align="center" width="33%">
 <img src="certificados/certificado2.png" width="100%" alt="Certificado 2"/><br/>
-<b>[NOMBRE DEL CERTIFICADO]</b><br/>
-<sub>[INSTITUCIÓN] · [AÑO]</sub>
+<b>Ethical Considerations for Generative AI</b><br/>
+<sub>IBM SkillsBuild · 2026</sub>
 </td>
 <td align="center" width="33%">
 <img src="certificados/certificado3.png" width="100%" alt="Certificado 3"/><br/>
-<b>[NOMBRE DEL CERTIFICADO]</b><br/>
-<sub>[INSTITUCIÓN] · [AÑO]</sub>
+<b>Introduction to Large Language Models</b><br/>
+<sub>IBM SkillsBuild · 2026</sub>
 </td>
 </tr>
 </table>
@@ -131,8 +131,9 @@ Cambiador de voz en tiempo real para Android con baja latencia.
  
 | Certificado | Institución | Año | Archivo |
 |---|---|---|---|
-| [NOMBRE] | [INSTITUCIÓN] | [AÑO] | [Ver PDF](certificados/archivo1.pdf) |
-| [NOMBRE] | [INSTITUCIÓN] | [AÑO] | [Ver PDF](certificados/archivo2.pdf) |
+| Domina la IA con Gemini | Santander OpenAcademy | 2026 | [Ver PDF](certificados/archivo1.pdf) |
+| Google: IA Práctica para Marketing | Santander OpenAcademy | 2026 | [Ver PDF](certificados/archivo2.pdf) |
+| Prompting responsable | Santander OpenAcademy | 2026 | [Ver PDF](certificados/archivo3.pdf) |
  
 </details>
  
@@ -140,7 +141,6 @@ Cambiador de voz en tiempo real para Android con baja latencia.
  
 ## 📌 Sección personalizada
  
-<!-- Copia este bloque para agregar más secciones -->
  
 **[TÍTULO DE TU APARTADO]**
  
